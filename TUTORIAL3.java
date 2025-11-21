@@ -13,8 +13,11 @@ public class TUTORIAL3
     
         int age=18; // local variable
         
+        TUTORIAL3 w1 = new TUTORIAL3();
+        
         System.out.println(age);
         System.out.println(TUTORIAL3.rrt);
+        System.out.println(w1.qty);
         
         // Implicit Typecasting
         
