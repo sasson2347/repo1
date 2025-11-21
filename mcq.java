@@ -7,9 +7,11 @@
  */
 public class mcq
 {
+    long l;
     public static void main (String[] args){
     
-        float b = 2.4544f;
-        System.out.println(b);
+        mcq d1 = new mcq();
+    System.out.println(d1.l);
+        
     }
 }
